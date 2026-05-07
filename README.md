@@ -2,6 +2,7 @@
 title: AI Code Review Agent
 emoji: 🚀
 sdk: streamlit
+python_version: 3.10
 app_port: 7860
 pinned: false
 ---
