@@ -1,11 +1,11 @@
 streamlit
-langchain==0.2.16
-langchain-google-genai==1.0.10
-langchain-community==0.2.16
-langchain-groq==0.1.10
+langchain
+langchain-google-genai
+langchain-community
+langchain-groq
 plotly
-pygithub==2.3.0
-pydantic==2.7.4
+pygithub
+pydantic
 pysqlite3-binary
 torch
 torchvision
